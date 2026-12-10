@@ -1,3 +1,5 @@
+> 🏛️ **Archived — retired to the attic.** This was my first end-to-end agentic project, built with Grok Build instead of ping-ponging snippets between an AI chat and my terminal. The spells still read fine, but nobody's casting them anymore: kept for history, not maintained. 🪄
+
 # 🪄 Mark's Enchanted Home VM Bootstrap
 
 Welcome, traveler! This is a modular, idempotent bootstrap suite to transform a fresh Debian/Ubuntu VM into a fully enchanted dev workstation. Each stage is a self-contained spell, safe to rerun, and logged in a treasure chest (`/opt/home_bootstrap/logs/archive/`).

@@ -30,11 +30,11 @@ if [ ! -f /root/.root_password_set ]; then
 fi
 
 # Install SSH key for mark (idempotent)
+# 🗝️ Placeholder: the real key was removed when this repo was archived.
+#    Provide your own public key, e.g.  SSH_PUBKEY="ssh-ed25519 AAAA... you@host" bash install.sh
+SSH_PUBKEY="${SSH_PUBKEY:?set SSH_PUBKEY to your SSH public key (paste your public key here)}"
 mkdir -p /home/mark/.ssh
-cat > /home/mark/.ssh/authorized_keys << 'EOF'
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEG3otktoD1Stvuci/JSYN0JanuWnCceBrmDgs0/Z5xo Connecting to my ThinkCentre
-
-EOF
+printf '%s\n' "$SSH_PUBKEY" > /home/mark/.ssh/authorized_keys
 chmod 700 /home/mark/.ssh
 chmod 600 /home/mark/.ssh/authorized_keys
 chown -R mark:mark /home/mark/.ssh
